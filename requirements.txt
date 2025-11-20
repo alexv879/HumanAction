@@ -1,0 +1,21 @@
+# YouTube Action Video Collector - Dependencies
+
+# YouTube Data API client library
+google-api-python-client>=2.100.0
+
+# Google authentication libraries
+google-auth>=2.23.0
+google-auth-oauthlib>=1.1.0
+google-auth-httplib2>=0.1.1
+
+# HTTP library
+httplib2>=0.22.0
+
+# URL handling
+urllib3>=2.0.0
+
+# Data processing
+python-dateutil>=2.8.2
+
+# Required for API client
+cachetools>=5.3.0

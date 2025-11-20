@@ -1,0 +1,24 @@
+{
+  "target_video_count": 200,
+  "min_duration_seconds": 8,
+  "max_duration_seconds": 15,
+  "max_results_per_query": 50,
+  "max_retries": 3,
+  "retry_delay_seconds": 2,
+  "api_quota_delay": 1,
+  "output_dir": "output",
+  "log_dir": "logs",
+  "export_formats": ["csv", "json"],
+  "videos_per_action": 6,
+  "comments": {
+    "target_video_count": "Total number of videos to collect across all actions",
+    "min_duration_seconds": "Minimum acceptable video duration",
+    "max_duration_seconds": "Maximum acceptable video duration",
+    "max_results_per_query": "Maximum results to fetch per search query",
+    "max_retries": "Number of retry attempts for failed API calls",
+    "retry_delay_seconds": "Initial delay between retries (exponential backoff)",
+    "api_quota_delay": "Delay between API calls to avoid quota issues",
+    "videos_per_action": "Target number of videos per action label (200 videos / 38 actions ≈ 5-6)",
+    "export_formats": "Output formats: csv, json, or both"
+  }
+}
